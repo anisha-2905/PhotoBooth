@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Node modules (if you ever add npm)
+node_modules/
+
+# Build folders
+dist/
+build/
+
+# Cache
+.cache/
