@@ -1,6 +1,6 @@
 # Puzzle Booth
 
-An interactive AI-powered photo booth that transforms a captured photo into a draggable puzzle using real-time hand tracking.
+An interactive photo booth that transforms a captured photo into a draggable puzzle using real-time hand tracking.
 
 Users create a frame with both hands, capture a photo using pinch gestures, solve the generated puzzle using hand gestures, and save the completed image as part of a downloadable photo strip.
 
@@ -82,9 +82,6 @@ Puzzle-Booth/
 │
 ├── css/
 │   └── styles.css
-│
-├── assets/
-│
 ├── app.js
 ├── index.html
 └── README.md
@@ -116,22 +113,6 @@ npx serve
 
 ---
 
-## Screenshots
-
-### Desktop
-
-(Add screenshot here)
-
-### Puzzle Mode
-
-(Add screenshot here)
-
-### Photo Strip
-
-(Add screenshot here)
-
----
-
 ##  Highlights
 
 - Real-time computer vision interaction
@@ -139,20 +120,10 @@ npx serve
 - Interactive puzzle gameplay
 - Canvas-based rendering
 - Dynamic animations
-- Modern browser APIs
 
 ---
 
-## Future Improvements
 
-- Multiple puzzle difficulty levels
-- Custom photo filters
-- Multiplayer mode
-- Sound settings
-- Mobile optimization
-- More photo booth themes
-
----
 
 ## Author
 
